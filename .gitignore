@@ -1,0 +1,6 @@
+venv/
+bot.log
+input/
+done/
+manual_review/
+__pycache__/
